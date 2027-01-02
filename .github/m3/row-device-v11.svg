@@ -7,6 +7,6 @@
       <line x1="36.5" y1="39.2" x2="39.5" y2="39.2" />
     </g></g>
   <text x="72" y="29.5" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15.5" font-weight="500">Device Tree</text>
-  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Device-specific configuration (SM-A600G)</text>
+  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Device-specific configuration</text>
   <path d="M644 37 L652 29 M646 29 H652 V35" stroke="#9A93A5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

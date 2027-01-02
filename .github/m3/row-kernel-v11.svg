@@ -3,10 +3,14 @@
   <path d="M 5 0 H 675 A 5 5 0 0 1 680 5 V 61 A 5 5 0 0 1 675 66 H 5 A 5 5 0 0 1 0 61 V 5 A 5 5 0 0 1 5 0 Z" fill="#1D1B20" />
   <circle cx="38" cy="33" r="19" fill="#163638" />
   <g transform="translate(38, 33) scale(1.0) translate(-38, -33)"><g stroke="#2EC7CE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M38 24 L46.5 28.5 V37.5 L38 42 L29.5 37.5 V28.5 Z" />
-      <path d="M29.5 28.5 L38 33 L46.5 28.5 M38 33 V42" />
+      <rect x="31" y="26" width="14" height="14" rx="2.5" />
+      <rect x="35" y="30" width="6" height="6" rx="1" fill="#2EC7CE" stroke="none" />
+      <line x1="35" y1="23" x2="35" y2="26" /><line x1="41" y1="23" x2="41" y2="26" />
+      <line x1="35" y1="40" x2="35" y2="43" /><line x1="41" y1="40" x2="41" y2="43" />
+      <line x1="28" y1="30" x2="31" y2="30" /><line x1="28" y1="36" x2="31" y2="36" />
+      <line x1="45" y1="30" x2="48" y2="30" /><line x1="45" y1="36" x2="48" y2="36" />
     </g></g>
-  <text x="72" y="29.5" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15.5" font-weight="500">Vendor Blobs</text>
-  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Proprietary device binaries (SM-A600G)</text>
+  <text x="72" y="29.5" fill="#ECE6F0" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="15.5" font-weight="500">Kernel Source</text>
+  <text x="72" y="48" fill="#9A93A5" font-family="'GoogleSansM3', 'Google Sans', 'Product Sans', sans-serif" font-size="12.5" font-weight="400">Linux 3.18.140 kernel source</text>
   <path d="M644 37 L652 29 M646 29 H652 V35" stroke="#9A93A5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
